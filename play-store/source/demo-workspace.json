@@ -1,0 +1,2531 @@
+{
+  "onboardingComplete": true,
+  "months": {
+    "2026-01": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-01-salary-1",
+          "date": "2026-01-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-01-rent-1",
+          "date": "2026-01-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-01-retirement-2",
+          "date": "2026-01-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-01-groceries-3",
+          "date": "2026-01-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 825
+        },
+        {
+          "id": "2026-01-utilities-4",
+          "date": "2026-01-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-01-transport-5",
+          "date": "2026-01-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-01-subscriptions-6",
+          "date": "2026-01-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-01-donation-7",
+          "date": "2026-01-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-01-emergency-8",
+          "date": "2026-01-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-01-holiday-9",
+          "date": "2026-01-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-01-dining-10",
+          "date": "2026-01-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-01-groceries-11",
+          "date": "2026-01-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-01-freelance-12",
+          "date": "2026-01-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-01-hobbies-13",
+          "date": "2026-01-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-01-groceries-15",
+          "date": "2026-01-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-01-transport-18",
+          "date": "2026-01-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-01-groceries-20",
+          "date": "2026-01-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-02": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-02-salary-1",
+          "date": "2026-02-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-02-rent-1",
+          "date": "2026-02-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-02-retirement-2",
+          "date": "2026-02-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-02-groceries-3",
+          "date": "2026-02-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 830
+        },
+        {
+          "id": "2026-02-utilities-4",
+          "date": "2026-02-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-02-transport-5",
+          "date": "2026-02-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-02-subscriptions-6",
+          "date": "2026-02-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-02-donation-7",
+          "date": "2026-02-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-02-emergency-8",
+          "date": "2026-02-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-02-holiday-9",
+          "date": "2026-02-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-02-dining-10",
+          "date": "2026-02-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-02-groceries-11",
+          "date": "2026-02-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-02-freelance-12",
+          "date": "2026-02-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-02-hobbies-13",
+          "date": "2026-02-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-02-groceries-15",
+          "date": "2026-02-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-02-transport-18",
+          "date": "2026-02-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-02-groceries-20",
+          "date": "2026-02-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-03": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-03-salary-1",
+          "date": "2026-03-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-03-rent-1",
+          "date": "2026-03-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-03-retirement-2",
+          "date": "2026-03-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-03-groceries-3",
+          "date": "2026-03-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 835
+        },
+        {
+          "id": "2026-03-utilities-4",
+          "date": "2026-03-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-03-transport-5",
+          "date": "2026-03-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-03-subscriptions-6",
+          "date": "2026-03-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-03-donation-7",
+          "date": "2026-03-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-03-emergency-8",
+          "date": "2026-03-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-03-holiday-9",
+          "date": "2026-03-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-03-dining-10",
+          "date": "2026-03-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-03-groceries-11",
+          "date": "2026-03-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-03-freelance-12",
+          "date": "2026-03-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-03-hobbies-13",
+          "date": "2026-03-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-03-groceries-15",
+          "date": "2026-03-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-03-transport-18",
+          "date": "2026-03-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-03-groceries-20",
+          "date": "2026-03-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-04": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-04-salary-1",
+          "date": "2026-04-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-04-rent-1",
+          "date": "2026-04-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-04-retirement-2",
+          "date": "2026-04-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-04-groceries-3",
+          "date": "2026-04-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 840
+        },
+        {
+          "id": "2026-04-utilities-4",
+          "date": "2026-04-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-04-transport-5",
+          "date": "2026-04-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-04-subscriptions-6",
+          "date": "2026-04-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-04-donation-7",
+          "date": "2026-04-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-04-emergency-8",
+          "date": "2026-04-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-04-holiday-9",
+          "date": "2026-04-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-04-dining-10",
+          "date": "2026-04-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-04-groceries-11",
+          "date": "2026-04-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-04-freelance-12",
+          "date": "2026-04-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-04-hobbies-13",
+          "date": "2026-04-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-04-groceries-15",
+          "date": "2026-04-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-04-transport-18",
+          "date": "2026-04-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-04-groceries-20",
+          "date": "2026-04-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-05": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-05-salary-1",
+          "date": "2026-05-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-05-rent-1",
+          "date": "2026-05-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-05-retirement-2",
+          "date": "2026-05-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-05-groceries-3",
+          "date": "2026-05-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 845
+        },
+        {
+          "id": "2026-05-utilities-4",
+          "date": "2026-05-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-05-transport-5",
+          "date": "2026-05-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-05-subscriptions-6",
+          "date": "2026-05-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-05-donation-7",
+          "date": "2026-05-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-05-emergency-8",
+          "date": "2026-05-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-05-holiday-9",
+          "date": "2026-05-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-05-dining-10",
+          "date": "2026-05-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-05-groceries-11",
+          "date": "2026-05-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-05-freelance-12",
+          "date": "2026-05-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-05-hobbies-13",
+          "date": "2026-05-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-05-groceries-15",
+          "date": "2026-05-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-05-transport-18",
+          "date": "2026-05-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-05-groceries-20",
+          "date": "2026-05-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-06": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-06-salary-1",
+          "date": "2026-06-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-06-rent-1",
+          "date": "2026-06-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-06-retirement-2",
+          "date": "2026-06-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-06-groceries-3",
+          "date": "2026-06-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 850
+        },
+        {
+          "id": "2026-06-utilities-4",
+          "date": "2026-06-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-06-transport-5",
+          "date": "2026-06-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-06-subscriptions-6",
+          "date": "2026-06-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-06-donation-7",
+          "date": "2026-06-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-06-emergency-8",
+          "date": "2026-06-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-06-holiday-9",
+          "date": "2026-06-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-06-dining-10",
+          "date": "2026-06-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-06-groceries-11",
+          "date": "2026-06-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-06-freelance-12",
+          "date": "2026-06-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-06-hobbies-13",
+          "date": "2026-06-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-06-groceries-15",
+          "date": "2026-06-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-06-transport-18",
+          "date": "2026-06-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-06-groceries-20",
+          "date": "2026-06-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-07": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-07-salary-1",
+          "date": "2026-07-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-07-rent-1",
+          "date": "2026-07-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-07-retirement-2",
+          "date": "2026-07-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-07-groceries-3",
+          "date": "2026-07-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 855
+        },
+        {
+          "id": "2026-07-utilities-4",
+          "date": "2026-07-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-07-transport-5",
+          "date": "2026-07-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-07-subscriptions-6",
+          "date": "2026-07-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-07-donation-7",
+          "date": "2026-07-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-07-emergency-8",
+          "date": "2026-07-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-07-holiday-9",
+          "date": "2026-07-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-07-dining-10",
+          "date": "2026-07-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-07-groceries-11",
+          "date": "2026-07-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-07-freelance-12",
+          "date": "2026-07-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-07-hobbies-13",
+          "date": "2026-07-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-07-groceries-15",
+          "date": "2026-07-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-07-transport-18",
+          "date": "2026-07-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-07-groceries-20",
+          "date": "2026-07-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-08": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-08-salary-1",
+          "date": "2026-08-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-08-rent-1",
+          "date": "2026-08-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-08-retirement-2",
+          "date": "2026-08-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-08-groceries-3",
+          "date": "2026-08-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 860
+        },
+        {
+          "id": "2026-08-utilities-4",
+          "date": "2026-08-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-08-transport-5",
+          "date": "2026-08-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-08-subscriptions-6",
+          "date": "2026-08-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-08-donation-7",
+          "date": "2026-08-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-08-emergency-8",
+          "date": "2026-08-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-08-holiday-9",
+          "date": "2026-08-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-08-dining-10",
+          "date": "2026-08-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-08-groceries-11",
+          "date": "2026-08-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-08-freelance-12",
+          "date": "2026-08-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-08-hobbies-13",
+          "date": "2026-08-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-08-groceries-15",
+          "date": "2026-08-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-08-transport-18",
+          "date": "2026-08-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-08-groceries-20",
+          "date": "2026-08-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-09": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-09-salary-1",
+          "date": "2026-09-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-09-rent-1",
+          "date": "2026-09-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-09-retirement-2",
+          "date": "2026-09-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-09-groceries-3",
+          "date": "2026-09-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 865
+        },
+        {
+          "id": "2026-09-utilities-4",
+          "date": "2026-09-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-09-transport-5",
+          "date": "2026-09-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-09-subscriptions-6",
+          "date": "2026-09-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-09-donation-7",
+          "date": "2026-09-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-09-emergency-8",
+          "date": "2026-09-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-09-holiday-9",
+          "date": "2026-09-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-09-dining-10",
+          "date": "2026-09-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-09-groceries-11",
+          "date": "2026-09-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-09-freelance-12",
+          "date": "2026-09-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-09-hobbies-13",
+          "date": "2026-09-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-09-groceries-15",
+          "date": "2026-09-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-09-transport-18",
+          "date": "2026-09-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-09-groceries-20",
+          "date": "2026-09-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-10": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-10-salary-1",
+          "date": "2026-10-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-10-rent-1",
+          "date": "2026-10-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-10-retirement-2",
+          "date": "2026-10-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-10-groceries-3",
+          "date": "2026-10-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 870
+        },
+        {
+          "id": "2026-10-utilities-4",
+          "date": "2026-10-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-10-transport-5",
+          "date": "2026-10-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-10-subscriptions-6",
+          "date": "2026-10-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-10-donation-7",
+          "date": "2026-10-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-10-emergency-8",
+          "date": "2026-10-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-10-holiday-9",
+          "date": "2026-10-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-10-dining-10",
+          "date": "2026-10-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-10-groceries-11",
+          "date": "2026-10-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-10-freelance-12",
+          "date": "2026-10-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-10-hobbies-13",
+          "date": "2026-10-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-10-groceries-15",
+          "date": "2026-10-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-10-transport-18",
+          "date": "2026-10-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-10-groceries-20",
+          "date": "2026-10-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    },
+    "2026-11": {
+      "groups": [
+        {
+          "id": "income",
+          "name": "Income",
+          "items": [
+            {
+              "id": "salary",
+              "name": "Salary (Post Tax)",
+              "amount": 32000
+            },
+            {
+              "id": "freelance",
+              "name": "Freelance work",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "name": "Everyday essentials",
+          "classification": "need",
+          "icon": "home",
+          "items": [
+            {
+              "id": "rent",
+              "name": "Rent",
+              "amount": 8500
+            },
+            {
+              "id": "groceries",
+              "name": "Groceries",
+              "amount": 3500
+            },
+            {
+              "id": "transport",
+              "name": "Transport",
+              "amount": 1800
+            },
+            {
+              "id": "utilities",
+              "name": "Electricity & water",
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "lifestyle",
+          "name": "Life & leisure",
+          "classification": "want",
+          "icon": "coffee",
+          "items": [
+            {
+              "id": "dining",
+              "name": "Dining out",
+              "amount": 1400
+            },
+            {
+              "id": "hobbies",
+              "name": "Hobbies",
+              "amount": 1100
+            },
+            {
+              "id": "subscriptions",
+              "name": "Subscriptions",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "saving",
+          "name": "Future plans",
+          "classification": "saving",
+          "icon": "piggy",
+          "items": [
+            {
+              "id": "emergency",
+              "name": "Emergency fund",
+              "amount": 3000
+            },
+            {
+              "id": "holiday",
+              "name": "Holiday fund",
+              "amount": 1500
+            },
+            {
+              "id": "retirement",
+              "name": "Retirement",
+              "amount": 2000
+            }
+          ]
+        },
+        {
+          "id": "giving",
+          "name": "Giving",
+          "classification": "giving",
+          "icon": "gift",
+          "items": [
+            {
+              "id": "donation",
+              "name": "Community support",
+              "amount": 500
+            }
+          ]
+        }
+      ],
+      "tx": [
+        {
+          "id": "2026-11-salary-1",
+          "date": "2026-11-01",
+          "item": "salary",
+          "desc": "Monthly salary",
+          "amount": 32000
+        },
+        {
+          "id": "2026-11-rent-1",
+          "date": "2026-11-01",
+          "item": "rent",
+          "desc": "Monthly rent",
+          "amount": 8500
+        },
+        {
+          "id": "2026-11-retirement-2",
+          "date": "2026-11-02",
+          "item": "retirement",
+          "desc": "Retirement contribution",
+          "amount": 2000
+        },
+        {
+          "id": "2026-11-groceries-3",
+          "date": "2026-11-03",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 875
+        },
+        {
+          "id": "2026-11-utilities-4",
+          "date": "2026-11-04",
+          "item": "utilities",
+          "desc": "Electricity & water",
+          "amount": 1080
+        },
+        {
+          "id": "2026-11-transport-5",
+          "date": "2026-11-05",
+          "item": "transport",
+          "desc": "Fuel & transport",
+          "amount": 950
+        },
+        {
+          "id": "2026-11-subscriptions-6",
+          "date": "2026-11-06",
+          "item": "subscriptions",
+          "desc": "Monthly subscriptions",
+          "amount": 449
+        },
+        {
+          "id": "2026-11-donation-7",
+          "date": "2026-11-07",
+          "item": "donation",
+          "desc": "Community support",
+          "amount": 500
+        },
+        {
+          "id": "2026-11-emergency-8",
+          "date": "2026-11-08",
+          "item": "emergency",
+          "desc": "Emergency fund contribution",
+          "amount": 500
+        },
+        {
+          "id": "2026-11-holiday-9",
+          "date": "2026-11-09",
+          "item": "holiday",
+          "desc": "Holiday savings",
+          "amount": 200
+        },
+        {
+          "id": "2026-11-dining-10",
+          "date": "2026-11-10",
+          "item": "dining",
+          "desc": "Lunch with friends",
+          "amount": 360
+        },
+        {
+          "id": "2026-11-groceries-11",
+          "date": "2026-11-11",
+          "item": "groceries",
+          "desc": "Fresh produce & pantry",
+          "amount": 680
+        },
+        {
+          "id": "2026-11-freelance-12",
+          "date": "2026-11-12",
+          "item": "freelance",
+          "desc": "Freelance project",
+          "amount": 2000
+        },
+        {
+          "id": "2026-11-hobbies-13",
+          "date": "2026-11-13",
+          "item": "hobbies",
+          "desc": "Weekend activities",
+          "amount": 620
+        },
+        {
+          "id": "2026-11-groceries-15",
+          "date": "2026-11-15",
+          "item": "groceries",
+          "desc": "Weekly groceries",
+          "amount": 740
+        },
+        {
+          "id": "2026-11-transport-18",
+          "date": "2026-11-18",
+          "item": "transport",
+          "desc": "Fuel top-up",
+          "amount": 620
+        },
+        {
+          "id": "2026-11-groceries-20",
+          "date": "2026-11-20",
+          "item": "groceries",
+          "desc": "Household essentials",
+          "amount": 580
+        }
+      ]
+    }
+  },
+  "goals": [
+    {
+      "id": "goal-emergency",
+      "item": "emergency",
+      "name": "Emergency fund",
+      "target": 30000,
+      "opening": 12500,
+      "date": "2027-06-30"
+    },
+    {
+      "id": "goal-holiday",
+      "item": "holiday",
+      "name": "A coastal getaway",
+      "target": 12000,
+      "opening": 3500,
+      "date": "2027-12-01"
+    }
+  ]
+}

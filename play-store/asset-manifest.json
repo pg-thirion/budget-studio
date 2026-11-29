@@ -1,0 +1,242 @@
+[
+  {
+    "file": "screenshots/phone/01-overview.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 89251,
+    "sha256": "0a20c7c12b6888908f6e24259ff2de2cfda2257c01fe200a6c1d9645e3ec36ba",
+    "altText": "Monthly overview with recorded income, outgoings and balance in rand"
+  },
+  {
+    "file": "screenshots/phone/02-budget.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 88945,
+    "sha256": "c9a18e1d0b0d00c2b3332fc04e3f55af8596584aeb4a9dbe06e49a638ca6cd4e",
+    "altText": "Monthly budget planner with income and custom spending categories"
+  },
+  {
+    "file": "screenshots/phone/03-transactions.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 86208,
+    "sha256": "11b504bb4f9b48909d43142209591199c18d68de4f0f12157b9c621ba783088b",
+    "altText": "Recorded transactions with amounts in rand, search and category filters"
+  },
+  {
+    "file": "screenshots/phone/04-savings-goals.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 88480,
+    "sha256": "fd07449604a8e576144cc8b7a15704854fe5efecfca2582f880e64d48d437f97",
+    "altText": "Savings targets and recorded contributions towards an emergency fund and holiday"
+  },
+  {
+    "file": "screenshots/phone/05-annual-report.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 92979,
+    "sha256": "c5938b1835e2d66dea1857f7bfbf014f9b2f04974c935e78c164daf0f1c2ae2b",
+    "altText": "Annual report with recorded income, outgoings and cash-flow chart"
+  },
+  {
+    "file": "screenshots/phone/06-dark-mode.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 85240,
+    "sha256": "a4f4a73997b74ceb702efe2915057fbb7e9acbac4047860ea37d371eac29fc8a",
+    "altText": "Ledger monthly overview using the dark appearance"
+  },
+  {
+    "file": "screenshots/phone/07-allocation-chart.png",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "bytes": 93808,
+    "sha256": "ecdc96473e1b5a0b5f53f6abd82d217d3c198a1f6ff425787f68d37d2e93bc44",
+    "altText": "Doughnut chart showing recorded outgoings by budget classification"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/01-overview.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 68350,
+    "sha256": "a9d6404b0d5a1e7de4eb67e38f32d8166c7ec556873efcf76cc213641275adde",
+    "altText": "Monthly overview with recorded income, outgoings and balance in rand"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/02-budget.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 65287,
+    "sha256": "0ff2724fadd3ed026f7f17fe79cc635e7385f5ea7d38c4420b2efef1cec2e8c5",
+    "altText": "Monthly budget planner with income and custom spending categories"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/03-transactions.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 64504,
+    "sha256": "84bf417b39953526912927582c86d4319bce03729c74865cfd91e2a73007a914",
+    "altText": "Recorded transactions with amounts in rand, search and category filters"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/04-savings-goals.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 63097,
+    "sha256": "3a7abb376dd61b4aeb2483047c3a3e684722a440cb22386de0db9d42bcd930d1",
+    "altText": "Savings targets and recorded contributions towards an emergency fund and holiday"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/05-annual-report.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 68565,
+    "sha256": "bea017ec9bb15365f6c3aaee6254b8c61af8b932721fd33a8fe0dbaa5dec0fba",
+    "altText": "Annual report with recorded income, outgoings and cash-flow chart"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/06-dark-mode.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 62413,
+    "sha256": "77077640a61ae6112ab83c27d749e27014d89ed71dc25160284c7c9f6755948f",
+    "altText": "Ledger monthly overview using the dark appearance"
+  },
+  {
+    "file": "screenshots/tablet-10-inch/07-allocation-chart.png",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "bytes": 70520,
+    "sha256": "cb700a31ffa442f2ec1695080459d2a102a20f5fc8812bfebb60cab12de95b83",
+    "altText": "Doughnut chart showing recorded outgoings by budget classification"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/01-overview.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 117971,
+    "sha256": "bbc58b97a19dbe8025240502004f505fa9dcaf304be6e82970beacfe93250ca9",
+    "altText": "Monthly overview with recorded income, outgoings and balance in rand"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/02-budget.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 108251,
+    "sha256": "661a10d490a1bafdac8e420b7a734bc8b7d4ef4e5b52e8eecd041509b4f43178",
+    "altText": "Monthly budget planner with income and custom spending categories"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/03-transactions.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 118732,
+    "sha256": "1fb592b0c6f1818b0c9e230e02407d7dc21097e12a705b820e1d7d93bd5fc96a",
+    "altText": "Recorded transactions with amounts in rand, search and category filters"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/04-savings-goals.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 108732,
+    "sha256": "a17b8368df39ae9b795349ea984b9a76e101cf738e5040026b2632f7bd7154d9",
+    "altText": "Savings targets and recorded contributions towards an emergency fund and holiday"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/05-annual-report.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 139819,
+    "sha256": "d53d849dfc1311579dea90b7e63411050373093bcab840fac6f33c20b30d1b96",
+    "altText": "Annual report with recorded income, outgoings and cash-flow chart"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/06-dark-mode.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 112697,
+    "sha256": "142e2d22d76b324f1562a4506facd8473afbbcc10414964e04d4e6ecdcd10f2f",
+    "altText": "Ledger monthly overview using the dark appearance"
+  },
+  {
+    "file": "screenshots/tablet-7-inch/07-allocation-chart.png",
+    "dimensions": [
+      1440,
+      2560
+    ],
+    "bytes": 117984,
+    "sha256": "0fd8fc32c4502eb1371ab89e4a74ecc0296d29405096ec8c543c0b17b174032c",
+    "altText": "Doughnut chart showing recorded outgoings by budget classification"
+  },
+  {
+    "file": "graphics/feature-graphic-1024x500.png",
+    "dimensions": [
+      1024,
+      500
+    ],
+    "bytes": 375473,
+    "sha256": "cb1b4842c5ad3ad00428f1e73ad01927316122a2dc9aa3ecbf764f47aa6e7733",
+    "altText": "Ledger budgeting artwork with a mint allocation ring on teal"
+  },
+  {
+    "file": "graphics/feature-graphic-goals-1024x500.png",
+    "dimensions": [
+      1024,
+      500
+    ],
+    "bytes": 377398,
+    "sha256": "d5463668cdf31f8c16733efcc8f25cfca7e4ceedfd50460e4b3eb0bd4592b5ef",
+    "altText": "Ledger budgeting artwork with a mint allocation ring on teal"
+  },
+  {
+    "file": "graphics/app-icon-512.png",
+    "dimensions": [
+      512,
+      512
+    ],
+    "bytes": 77116,
+    "sha256": "ef59caff485758656a316a644f2776c8b8605125c93d52debd9645596a3aeddd",
+    "altText": "Ledger white wallet and allocation mark on teal"
+  }
+]

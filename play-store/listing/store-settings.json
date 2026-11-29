@@ -1,0 +1,15 @@
+{
+  "defaultLanguage": "en-GB",
+  "appType": "App",
+  "category": "Finance",
+  "pricing": "Free",
+  "developerName": "BuildMyApp",
+  "supportEmail": "gawiethirion0812@gmail.com",
+  "applicationId": "com.pgthirion.budget_studio",
+  "sourceVersion": "0.1.4+5",
+  "privacyPolicyUrl": "https://pg-thirion.github.io/budget-studio/privacy-policy.html",
+  "websiteUrl": "https://pg-thirion.github.io/budget-studio/",
+  "adsInCurrentSource": false,
+  "inAppPurchasesInCurrentSource": false,
+  "note": "The public privacy policy returned HTTP 200 on 2026-11-29. The release binary, deletion process and Console declarations still require verification."
+}

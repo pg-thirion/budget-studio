@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add an in-app privacy policy and matching GitHub Pages HTML, plus a Google Play listing pack with graphics and fictional-data screenshots for phones and tablets, in mobile 0.1.4+5.
 - Add saved System, Light, Dark and true-black AMOLED appearance modes, unify surfaces and balance-card colours, and increase menu, form and action spacing in mobile 0.1.3+4.
 - Add allocation doughnut, cumulative outgoings and annual cash-flow charts using recorded budget data, and replace the Android book icon with a wallet and allocation mark in mobile 0.1.2+3.
 - Update the Android launcher icon with a teal Ledger mark, adaptive shapes and themed icon support; bump the mobile app to 0.1.1+2.

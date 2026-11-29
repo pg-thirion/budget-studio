@@ -6,6 +6,8 @@ Private ZAR monthly budget workspace. No financial figures or personal data are 
 
 Android and iOS setup, testing and build steps are in [mobile/README.md](mobile/README.md).
 
+Google Play copy, graphics, phone and tablet screenshots, and release checks are in [play-store/README.md](play-store/README.md). The [privacy policy](https://pg-thirion.github.io/budget-studio/privacy-policy.html) is published from `android` → `/docs` using GitHub Pages.
+
 ## Configure Supabase
 Create a project and run the SQL migration in `supabase/migrations`. Enable email/password sign-ups and email confirmation in Authentication. Set Site URL to https://budget-studio-taupe.vercel.app and add that exact URL to the redirect allowlist. The registration screen requires a password of at least 12 characters. Never use a service-role key in this frontend.
 

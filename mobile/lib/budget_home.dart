@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 import 'editors.dart';
+import 'privacy_policy.dart';
 import 'reports.dart';
 import 'theme.dart';
 import 'workspace.dart';
@@ -861,6 +862,15 @@ class _BudgetHomeState extends State<BudgetHome> {
               leading: const Icon(Icons.help_outline),
               title: const Text('Budgeting guide'),
               onTap: _guide,
+            ),
+            ListTile(
+              leading: const Icon(Icons.privacy_tip_outlined),
+              title: const Text('Privacy policy'),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => const PrivacyPolicyScreen(),
+                ),
+              ),
             ),
             ListTile(
               leading: const Icon(Icons.logout),

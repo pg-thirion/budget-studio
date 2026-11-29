@@ -1,0 +1,26 @@
+Prepared and verified on 29 November 2026 for source version 0.1.4+5.
+
+Flutter test --no-pub --no-test-assets test tool/capture_store_test.dart:
+19 tests passed, including Settings privacy navigation with 2x text and 21 screenshot renders.
+
+Flutter analyze --no-pub:
+No issues found.
+
+Image validation:
+24 upload assets: 21 screenshots, two alternative feature graphics, one store icon.
+Dimensions, RGB/RGBA modes, file-size limits and text lengths checked.
+Policy disclosures match between app and HTML.
+Policy HTML checked at 360px and 1280px without horizontal overflow.
+ZIP CRC integrity checked by source/build_pack.py.
+Contact sheet and primary graphic visually inspected.
+
+Public policy:
+https://pg-thirion.github.io/budget-studio/privacy-policy.html
+Anonymous HTTP GET returned 200 and the Ledger/BuildMyApp policy content.
+GitHub Pages source: android branch, /docs folder.
+Repository was already public; visibility was not changed.
+
+Not verified:
+Signed release bundle, physical-device rendering, production authentication,
+cloud isolation/sync, deletion fulfilment, provider retention settings or Play Console acceptance.
+No Play Console upload was performed. No full Git-history audit was performed.

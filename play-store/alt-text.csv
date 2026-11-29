@@ -1,0 +1,25 @@
+file,alt_text
+screenshots/phone/01-overview.png,"Monthly overview with recorded income, outgoings and balance in rand"
+screenshots/phone/02-budget.png,Monthly budget planner with income and custom spending categories
+screenshots/phone/03-transactions.png,"Recorded transactions with amounts in rand, search and category filters"
+screenshots/phone/04-savings-goals.png,Savings targets and recorded contributions towards an emergency fund and holiday
+screenshots/phone/05-annual-report.png,"Annual report with recorded income, outgoings and cash-flow chart"
+screenshots/phone/06-dark-mode.png,Ledger monthly overview using the dark appearance
+screenshots/phone/07-allocation-chart.png,Doughnut chart showing recorded outgoings by budget classification
+screenshots/tablet-10-inch/01-overview.png,"Monthly overview with recorded income, outgoings and balance in rand"
+screenshots/tablet-10-inch/02-budget.png,Monthly budget planner with income and custom spending categories
+screenshots/tablet-10-inch/03-transactions.png,"Recorded transactions with amounts in rand, search and category filters"
+screenshots/tablet-10-inch/04-savings-goals.png,Savings targets and recorded contributions towards an emergency fund and holiday
+screenshots/tablet-10-inch/05-annual-report.png,"Annual report with recorded income, outgoings and cash-flow chart"
+screenshots/tablet-10-inch/06-dark-mode.png,Ledger monthly overview using the dark appearance
+screenshots/tablet-10-inch/07-allocation-chart.png,Doughnut chart showing recorded outgoings by budget classification
+screenshots/tablet-7-inch/01-overview.png,"Monthly overview with recorded income, outgoings and balance in rand"
+screenshots/tablet-7-inch/02-budget.png,Monthly budget planner with income and custom spending categories
+screenshots/tablet-7-inch/03-transactions.png,"Recorded transactions with amounts in rand, search and category filters"
+screenshots/tablet-7-inch/04-savings-goals.png,Savings targets and recorded contributions towards an emergency fund and holiday
+screenshots/tablet-7-inch/05-annual-report.png,"Annual report with recorded income, outgoings and cash-flow chart"
+screenshots/tablet-7-inch/06-dark-mode.png,Ledger monthly overview using the dark appearance
+screenshots/tablet-7-inch/07-allocation-chart.png,Doughnut chart showing recorded outgoings by budget classification
+graphics/feature-graphic-1024x500.png,Ledger budgeting artwork with a mint allocation ring on teal
+graphics/feature-graphic-goals-1024x500.png,Ledger budgeting artwork with a mint allocation ring on teal
+graphics/app-icon-512.png,Ledger white wallet and allocation mark on teal

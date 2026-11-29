@@ -1,0 +1,27 @@
+Give every rand a plan.
+
+Ledger helps you organise your monthly budget, record what comes in and goes out, and see how your savings goals are progressing. Built around South African rand, it brings your plans and recorded transactions into one clear workspace.
+
+PLAN YOUR MONTH
+Set planned income and organise outgoings into categories that make sense to you. Separate needs, wants, savings, giving and debt repayments. Compare your plan with recorded amounts and carry your budget forward to the next month.
+
+KNOW WHERE YOUR MONEY GOES
+Record income and expenses manually, add descriptions and find transactions with search and filters. Your monthly overview shows recorded income, outgoings and your actual balance, with an allocation chart and an outgoings chart to help you review the month.
+
+MAKE ROOM FOR YOUR GOALS
+Create savings goals with a target amount, optional target date and opening savings. Link each goal to a savings budget item and record contributions to track progress over time.
+
+SEE THE BIGGER PICTURE
+Look back through monthly history and review annual income, outgoings and cash flow. Compare your planned budget with recorded transactions to understand how your month is going.
+
+KEEP YOUR WORKSPACE TOGETHER
+Sign in to save and sync your budget to your account. Export a Ledger JSON backup to keep your own copy, or import a compatible backup to restore your workspace. Export before importing: an import replaces the existing workspace.
+
+CHOOSE YOUR APPEARANCE
+Follow your device's appearance or choose Light, Dark or AMOLED mode. Ledger adapts its navigation for larger tablet screens.
+
+BEFORE YOU START
+Ledger currently works in South African rand (ZAR). An account and internet connection are required for sign-in and cloud saving. Transactions are entered manually; Ledger does not connect to your bank, move money or provide financial advice. Charts and reports reflect the information you record.
+
+Built by BuildMyApp.
+Support: gawiethirion0812@gmail.com

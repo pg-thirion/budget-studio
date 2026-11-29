@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "mobile/lib/budget_home.dart": {
-    "mtime": 1795943626.728857,
-    "seen": 1795943742.5377629,
-    "ast_hash": "55e52967f83ca1525548f1f949c89d1b",
+    "mtime": 1795966105.599074,
+    "seen": 1795966958.731095,
+    "ast_hash": "ae17bddb23dd31df27e56b5938811bfc",
     "semantic_hash": ""
   },
   "mobile/lib/cloud.dart": {
@@ -108,9 +108,9 @@
     "semantic_hash": ""
   },
   "mobile/pubspec.yaml": {
-    "mtime": 1795943564.96847,
-    "seen": 1795943742.53854,
-    "ast_hash": "318c53a74de2fc1e07092aa731ecb2a3",
+    "mtime": 1795966727.0961769,
+    "seen": 1795966958.7326462,
+    "ast_hash": "0acb82332f8bf98e6c1e3b9e6dec81cb",
     "semantic_hash": ""
   },
   "mobile/test/budget_home_test.dart": {
@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1795944324.7957592,
-    "seen": 1795944368.7977781,
-    "ast_hash": "55a3f06b58e02c4a74b7e551a33dd258",
+    "mtime": 1795966728.3203301,
+    "seen": 1795966958.7344904,
+    "ast_hash": "a188f96456ae43e1aadebcaaf5c19de1",
     "semantic_hash": ""
   },
   "README.md": {
@@ -339,6 +339,270 @@
     "mtime": 1795943850.6898768,
     "seen": 1795944075.8233528,
     "ast_hash": "8339f7561f2684d9936148bf60be2389",
+    "semantic_hash": ""
+  },
+  "mobile/lib/privacy_policy.dart": {
+    "mtime": 1795966999.7269535,
+    "seen": 1795967182.338501,
+    "ast_hash": "b36b93f017adca8529c8338cd41e07d6",
+    "semantic_hash": ""
+  },
+  "mobile/test/privacy_policy_test.dart": {
+    "mtime": 1795966291.7741194,
+    "seen": 1795966958.7331502,
+    "ast_hash": "a7c6f11ad498e58e0be15caf7ba947a3",
+    "semantic_hash": ""
+  },
+  "mobile/tool/capture_store_test.dart": {
+    "mtime": 1795967033.2788503,
+    "seen": 1795967182.3411186,
+    "ast_hash": "7813d8c956d7123d2b6c8050e1566dac",
+    "semantic_hash": ""
+  },
+  "play-store/asset-manifest.json": {
+    "mtime": 1795967005.9567304,
+    "seen": 1795967182.3414855,
+    "ast_hash": "f9da54d76a3f2b49b073f4283b91f32d",
+    "semantic_hash": ""
+  },
+  "play-store/listing/store-settings.json": {
+    "mtime": 1795967177.093597,
+    "seen": 1795967182.3414893,
+    "ast_hash": "419d73968bae717b00b742d4802f9722",
+    "semantic_hash": ""
+  },
+  "play-store/source/build_pack.py": {
+    "mtime": 1795966363.2438962,
+    "seen": 1795966958.7342222,
+    "ast_hash": "930001d1358c4fcb8342b433d35755c0",
+    "semantic_hash": ""
+  },
+  "play-store/source/demo-workspace.json": {
+    "mtime": 1795967145.0985343,
+    "seen": 1795967182.3417845,
+    "ast_hash": "72f7381aab67a4371b3e9b486fe5ba19",
+    "semantic_hash": ""
+  },
+  "play-store/source/export_images.ps1": {
+    "mtime": 1795966247.5362594,
+    "seen": 1795966958.7342243,
+    "ast_hash": "59de10d5bebf032a61ea489ad75a4583",
+    "semantic_hash": ""
+  },
+  "docs/index.html": {
+    "mtime": 1795966836.4857738,
+    "seen": 1795966958.7347193,
+    "ast_hash": "387506f7481942e4a64cc5ec01ce8ce6",
+    "semantic_hash": ""
+  },
+  "docs/privacy-policy.html": {
+    "mtime": 1795967000.8243494,
+    "seen": 1795967182.3435113,
+    "ast_hash": "13a70914596d575852f77cdfb4016782",
+    "semantic_hash": ""
+  },
+  "play-store/README.md": {
+    "mtime": 1795967176.0184774,
+    "seen": 1795967182.3445606,
+    "ast_hash": "5edd4f185d3e6c334c748d0066919ff4",
+    "semantic_hash": ""
+  },
+  "play-store/listing/en-GB/full-description.txt": {
+    "mtime": 1795966243.2265399,
+    "seen": 1795966958.7355437,
+    "ast_hash": "727ec374be7c6e68be39540c372a84d3",
+    "semantic_hash": ""
+  },
+  "play-store/listing/en-GB/release-notes.txt": {
+    "mtime": 1795966244.317408,
+    "seen": 1795966958.7355459,
+    "ast_hash": "bbde56ef5e252b4737d1a8f3b7624c95",
+    "semantic_hash": ""
+  },
+  "play-store/listing/en-GB/short-description.txt": {
+    "mtime": 1795966242.200718,
+    "seen": 1795966958.735547,
+    "ast_hash": "610f3a4630a4ee00fb828218c210093c",
+    "semantic_hash": ""
+  },
+  "play-store/listing/en-GB/title.txt": {
+    "mtime": 1795966241.091402,
+    "seen": 1795966958.7355485,
+    "ast_hash": "0d213582ddb34a6cd6a48b5218a7477b",
+    "semantic_hash": ""
+  },
+  "play-store/preview.html": {
+    "mtime": 1795967005.5549986,
+    "seen": 1795967182.345855,
+    "ast_hash": "2b301aa4606381caa940ac514809f462",
+    "semantic_hash": ""
+  },
+  "play-store/source/feature-graphic.html": {
+    "mtime": 1795966246.425877,
+    "seen": 1795966958.7355509,
+    "ast_hash": "788b2aef2e7649deb011043ee6157982",
+    "semantic_hash": ""
+  },
+  "play-store/graphics/app-icon-512.png": {
+    "mtime": 1795966858.644593,
+    "seen": 1795966958.7442677,
+    "ast_hash": "261340715ad2a7c8cd20575dc0da5ed8",
+    "semantic_hash": ""
+  },
+  "play-store/graphics/feature-graphic-1024x500.png": {
+    "mtime": 1795967005.4117837,
+    "seen": 1795967182.3553216,
+    "ast_hash": "2c041fe324837739a3dac5f5cbb4c058",
+    "semantic_hash": ""
+  },
+  "play-store/graphics/feature-graphic-goals-1024x500.png": {
+    "mtime": 1795967005.5549986,
+    "seen": 1795967182.3553264,
+    "ast_hash": "2b1b7c8155dc154809aec947633fec56",
+    "semantic_hash": ""
+  },
+  "play-store/graphics/logo-master.png": {
+    "mtime": 1795942107.1591456,
+    "seen": 1795966958.7442741,
+    "ast_hash": "04413b853bf293968a9c3abad588d4a6",
+    "semantic_hash": ""
+  },
+  "play-store/preview-contact-sheet.jpg": {
+    "mtime": 1795967005.7881763,
+    "seen": 1795967182.3556254,
+    "ast_hash": "6edb5a8a2d42781920fff631a152eee9",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/01-overview.png": {
+    "mtime": 1795967146.4111176,
+    "seen": 1795967182.35563,
+    "ast_hash": "6d3ca54bcb7b563549414a92755ad234",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/02-budget.png": {
+    "mtime": 1795967147.50118,
+    "seen": 1795967182.355634,
+    "ast_hash": "27bfeea77486c66d29d30f2c1072a5aa",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/03-transactions.png": {
+    "mtime": 1795967148.1999416,
+    "seen": 1795967182.3556376,
+    "ast_hash": "8d04e9f849e791828f143577570f8e0b",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/04-savings-goals.png": {
+    "mtime": 1795967148.6870792,
+    "seen": 1795967182.3556406,
+    "ast_hash": "355d2732bcd37d3152e3ca38a1fd6fcd",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/05-annual-report.png": {
+    "mtime": 1795967149.3609676,
+    "seen": 1795967182.3556426,
+    "ast_hash": "a8b0dfe599fc3cd2c323fbe7e605eaa2",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/06-dark-mode.png": {
+    "mtime": 1795967149.6188715,
+    "seen": 1795967182.3556447,
+    "ast_hash": "65c5c543db06c9e202b2bcb0aa59bca5",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/phone/07-allocation-chart.png": {
+    "mtime": 1795967149.9138606,
+    "seen": 1795967182.3556466,
+    "ast_hash": "0ae46dd9a5bfd3745cb4aff3733697fa",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/01-overview.png": {
+    "mtime": 1795967153.6437829,
+    "seen": 1795967182.355649,
+    "ast_hash": "b16c2790d0242c987b25e1b342672740",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/02-budget.png": {
+    "mtime": 1795967154.053735,
+    "seen": 1795967182.3556507,
+    "ast_hash": "eece3cb7ca4ecf38792c4def2a952b2e",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/03-transactions.png": {
+    "mtime": 1795967154.4613874,
+    "seen": 1795967182.3556526,
+    "ast_hash": "e37c8d91040e10c2d171acf9a97799af",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/04-savings-goals.png": {
+    "mtime": 1795967154.8821688,
+    "seen": 1795967182.3556545,
+    "ast_hash": "39f6de9e35bcafbd6c5ffaa86113b3fb",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/05-annual-report.png": {
+    "mtime": 1795967155.5329201,
+    "seen": 1795967182.3556564,
+    "ast_hash": "63598f961523fef9b13c875588602d1c",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/06-dark-mode.png": {
+    "mtime": 1795967155.7071037,
+    "seen": 1795967182.3556588,
+    "ast_hash": "174a29230a44bc1e47335285f2820818",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-10-inch/07-allocation-chart.png": {
+    "mtime": 1795967155.9766488,
+    "seen": 1795967182.3556604,
+    "ast_hash": "2b685649342e1ee6bfb313969a8b95b9",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/01-overview.png": {
+    "mtime": 1795967150.25958,
+    "seen": 1795967182.355662,
+    "ast_hash": "02a4c6572f79926e57f5a62264b49d91",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/02-budget.png": {
+    "mtime": 1795967150.834992,
+    "seen": 1795967182.3556645,
+    "ast_hash": "db08729615678f99fab1f11e67e25e6b",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/03-transactions.png": {
+    "mtime": 1795967151.4060397,
+    "seen": 1795967182.355666,
+    "ast_hash": "874175e05ff44d9ae4732a373b596094",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/04-savings-goals.png": {
+    "mtime": 1795967151.9689965,
+    "seen": 1795967182.355668,
+    "ast_hash": "c28c8d25d8f13fdf67dc93c6e81ef538",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/05-annual-report.png": {
+    "mtime": 1795967152.7420812,
+    "seen": 1795967182.3556693,
+    "ast_hash": "d96cc59e784a7cd003b4fdebcdf4a606",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/06-dark-mode.png": {
+    "mtime": 1795967153.0964878,
+    "seen": 1795967182.355671,
+    "ast_hash": "f44c0b36eca7fadb0f59f954f2d30b91",
+    "semantic_hash": ""
+  },
+  "play-store/screenshots/tablet-7-inch/07-allocation-chart.png": {
+    "mtime": 1795967153.3779378,
+    "seen": 1795967182.3556728,
+    "ast_hash": "dc6fe044741746f321637e9a8048f0d9",
+    "semantic_hash": ""
+  },
+  "play-store/source/feature-background.png": {
+    "mtime": 1795965906.1528041,
+    "seen": 1795966958.7443075,
+    "ast_hash": "eed92ded7167f81e56ee8501501bd4d3",
     "semantic_hash": ""
   }
 }
