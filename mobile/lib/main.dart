@@ -8,6 +8,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'budget_home.dart';
 import 'cloud.dart';
 import 'sign_in.dart';
+import 'theme.dart';
 import 'workspace.dart';
 
 const _cloudUrl = String.fromEnvironment(
@@ -39,17 +40,15 @@ class LedgerApp extends StatefulWidget {
 class _LedgerAppState extends State<LedgerApp> {
   late final StreamSubscription<AuthState> _auth;
   late String? _user;
-  late ThemeMode _mode;
+  late AppAppearance _appearance;
 
   @override
   void initState() {
     super.initState();
     _user = widget.client.auth.currentUser?.id;
-    _mode = switch (widget.preferences.getString('ledger-theme')) {
-      'light' => ThemeMode.light,
-      'dark' => ThemeMode.dark,
-      _ => ThemeMode.system,
-    };
+    _appearance = AppAppearance.fromPreference(
+      widget.preferences.getString('ledger-theme'),
+    );
     _auth = widget.client.auth.onAuthStateChange.listen(
       (_) => _refreshSession(),
       onError: (Object _) {},
@@ -61,14 +60,9 @@ class _LedgerAppState extends State<LedgerApp> {
     if (mounted && _user != user) setState(() => _user = user);
   }
 
-  void _toggleTheme() {
-    final systemDark =
-        WidgetsBinding.instance.platformDispatcher.platformBrightness ==
-        Brightness.dark;
-    final dark =
-        _mode == ThemeMode.dark || (_mode == ThemeMode.system && systemDark);
-    setState(() => _mode = dark ? ThemeMode.light : ThemeMode.dark);
-    unawaited(widget.preferences.setString('ledger-theme', _mode.name));
+  void _setAppearance(AppAppearance appearance) {
+    setState(() => _appearance = appearance);
+    unawaited(widget.preferences.setString('ledger-theme', appearance.name));
   }
 
   @override
@@ -77,55 +71,15 @@ class _LedgerAppState extends State<LedgerApp> {
     super.dispose();
   }
 
-  ThemeData _theme(Brightness brightness) {
-    final dark = brightness == Brightness.dark;
-    final background = dark ? const Color(0xff101826) : const Color(0xfff4f6f9);
-    final panel = dark ? const Color(0xff192638) : Colors.white;
-    final line = dark ? const Color(0xff304056) : const Color(0xffe0e7ee);
-    final scheme = ColorScheme.fromSeed(
-      seedColor: const Color(0xff166b64),
-      brightness: brightness,
-      primary: dark ? const Color(0xff77ddc8) : const Color(0xff166b64),
-      surface: panel,
-      outlineVariant: line,
-      onSurface: dark ? const Color(0xffedf2fa) : const Color(0xff17253a),
-    );
-    final border = OutlineInputBorder(
-      borderRadius: BorderRadius.circular(12),
-      borderSide: BorderSide(color: line),
-    );
-    return ThemeData(
-      colorScheme: scheme,
-      scaffoldBackgroundColor: background,
-      appBarTheme: AppBarTheme(
-        backgroundColor: background,
-        surfaceTintColor: Colors.transparent,
-      ),
-      cardTheme: CardThemeData(
-        margin: EdgeInsets.zero,
-        color: panel,
-        elevation: 0,
-        shape: RoundedRectangleBorder(
-          side: BorderSide(color: line),
-          borderRadius: BorderRadius.circular(16),
-        ),
-      ),
-      navigationBarTheme: NavigationBarThemeData(backgroundColor: panel),
-      inputDecorationTheme: InputDecorationTheme(
-        filled: true,
-        fillColor: panel,
-        border: border,
-        enabledBorder: border,
-      ),
-    );
-  }
-
   @override
   Widget build(BuildContext context) => MaterialApp(
     title: 'Ledger',
-    theme: _theme(Brightness.light),
-    darkTheme: _theme(Brightness.dark),
-    themeMode: _mode,
+    theme: ledgerTheme(Brightness.light),
+    darkTheme: ledgerTheme(
+      Brightness.dark,
+      amoled: _appearance == AppAppearance.amoled,
+    ),
+    themeMode: _appearance.themeMode,
     debugShowCheckedModeBanner: false,
     home: _user == null
         ? SignInScreen(client: widget.client, onSignedIn: _refreshSession)
@@ -133,7 +87,8 @@ class _LedgerAppState extends State<LedgerApp> {
             key: ValueKey(_user),
             client: widget.client,
             user: _user!,
-            onTheme: _toggleTheme,
+            onTheme: _setAppearance,
+            appearance: _appearance,
           ),
   );
 }
@@ -144,11 +99,13 @@ class _CloudBudget extends StatefulWidget {
     required this.client,
     required this.user,
     required this.onTheme,
+    required this.appearance,
   });
 
   final SupabaseClient client;
   final String user;
-  final VoidCallback onTheme;
+  final ValueChanged<AppAppearance> onTheme;
+  final AppAppearance appearance;
 
   @override
   State<_CloudBudget> createState() => _CloudBudgetState();
@@ -385,6 +342,7 @@ class _CloudBudgetState extends State<_CloudBudget>
       onReload: _reload,
       onSignOut: _signOut,
       onTheme: widget.onTheme,
+      appearance: widget.appearance,
       onReplace: (replacement) {
         replacement.month(monthKey(ledgerToday()));
         replacement.goals;

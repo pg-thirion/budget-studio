@@ -6,6 +6,7 @@ import 'package:share_plus/share_plus.dart';
 
 import 'editors.dart';
 import 'reports.dart';
+import 'theme.dart';
 import 'workspace.dart';
 
 enum _Page { overview, budget, transactions, goals, more }
@@ -20,12 +21,15 @@ class BudgetHome extends StatefulWidget {
     required this.onReload,
     required this.onSignOut,
     required this.onTheme,
+    this.appearance = AppAppearance.system,
     this.onReplace,
   });
 
   final Workspace workspace;
   final String status;
-  final VoidCallback onChanged, onSave, onReload, onSignOut, onTheme;
+  final VoidCallback onChanged, onSave, onReload, onSignOut;
+  final ValueChanged<AppAppearance> onTheme;
+  final AppAppearance appearance;
   final ValueChanged<Workspace>? onReplace;
 
   @override
@@ -146,6 +150,7 @@ class _BudgetHomeState extends State<BudgetHome> {
       await showDialog<bool>(
         context: context,
         builder: (context) => AlertDialog(
+          actionsOverflowButtonSpacing: 8,
           title: Text(title),
           content: Text(body),
           actions: [
@@ -171,6 +176,7 @@ class _BudgetHomeState extends State<BudgetHome> {
     final openBudget = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
+        actionsOverflowButtonSpacing: 8,
         title: const Text('Welcome to Ledger'),
         content: const SingleChildScrollView(
           child: Text(
@@ -466,6 +472,7 @@ class _BudgetHomeState extends State<BudgetHome> {
               label: Text(_expandAll ? 'Collapse all' : 'Expand all'),
             ),
           ),
+          const SizedBox(width: 8),
           Expanded(
             child: FilledButton.tonalIcon(
               onPressed: _category,
@@ -507,7 +514,9 @@ class _BudgetHomeState extends State<BudgetHome> {
     final theme = Theme.of(context);
     return Card(
       child: ExpansionTile(
-        key: ValueKey((_month, data['id'], _expansionVersion, _groupId)),
+        key: PageStorageKey((_month, data['id'], _expansionVersion, _groupId)),
+        shape: const Border(),
+        collapsedShape: const Border(),
         initiallyExpanded:
             _expandAll ||
             _groupId != null ||
@@ -553,7 +562,8 @@ class _BudgetHomeState extends State<BudgetHome> {
               ),
             ),
           Wrap(
-            spacing: 4,
+            spacing: 8,
+            runSpacing: 8,
             children: [
               TextButton.icon(
                 onPressed: () => _item(data),
@@ -696,7 +706,8 @@ class _BudgetHomeState extends State<BudgetHome> {
               ),
             const SizedBox(height: 8),
             Wrap(
-              spacing: 6,
+              spacing: 8,
+              runSpacing: 8,
               children: [
                 FilledButton.tonal(
                   onPressed: () => _contribute(goal),
@@ -798,6 +809,27 @@ class _BudgetHomeState extends State<BudgetHome> {
         ),
       ] else ...[
         LedgerCard(
+          title: 'Appearance',
+          children: [
+            DropdownButtonFormField<AppAppearance>(
+              key: ValueKey(widget.appearance),
+              initialValue: widget.appearance,
+              isExpanded: true,
+              decoration: const InputDecoration(labelText: 'Colour mode'),
+              items: [
+                for (final appearance in AppAppearance.values)
+                  DropdownMenuItem(
+                    value: appearance,
+                    child: Text(appearance.label),
+                  ),
+              ],
+              onChanged: (appearance) {
+                if (appearance != null) widget.onTheme(appearance);
+              },
+            ),
+          ],
+        ),
+        LedgerCard(
           title: 'Workspace',
           children: [
             Semantics(liveRegion: true, child: Text(widget.status)),
@@ -825,11 +857,6 @@ class _BudgetHomeState extends State<BudgetHome> {
                 title: const Text('Import JSON backup'),
                 onTap: _importBackup,
               ),
-            ListTile(
-              leading: const Icon(Icons.contrast),
-              title: const Text('Switch appearance'),
-              onTap: widget.onTheme,
-            ),
             ListTile(
               leading: const Icon(Icons.help_outline),
               title: const Text('Budgeting guide'),
@@ -859,6 +886,8 @@ class _BudgetHomeState extends State<BudgetHome> {
         totals,
         (group) => _pageTo(_Page.budget, groupId: group['id'] as String),
         () => _pageTo(_Page.budget),
+        _monthData,
+        _month,
       ),
       _Page.budget => _budget(totals),
       _Page.transactions => _transactions(totals),

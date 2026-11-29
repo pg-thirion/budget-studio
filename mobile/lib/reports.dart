@@ -127,11 +127,483 @@ class ProgressLine extends StatelessWidget {
   }
 }
 
+class OutgoingsBreakdown extends StatelessWidget {
+  const OutgoingsBreakdown({super.key, required this.totals});
+  final MonthTotals totals;
+
+  @override
+  Widget build(BuildContext context) {
+    final recorded = totals.actualOutgoings > 0;
+    final total = recorded ? totals.actualOutgoings : totals.plannedOutgoings;
+    final slices = [
+      for (final (index, entry) in classifications.entries.skip(1).indexed)
+        (
+          label: entry.value,
+          value: recorded
+              ? totals.actualFor(entry.key)
+              : totals.planFor(entry.key),
+          color: _palette[index % _palette.length],
+        ),
+    ].where((slice) => slice.value > 0).toList();
+    return LedgerCard(
+      title: 'Where your money goes',
+      children: [
+        if (total == 0)
+          const Text('Plan a category in Budget to see your allocation.')
+        else ...[
+          Text(
+            recorded ? 'Recorded outgoings' : 'Planned allocation',
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+          Text(
+            zar(total),
+            style: Theme.of(
+              context,
+            ).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w700),
+          ),
+          const SizedBox(height: 20),
+          Center(
+            child: SizedBox.square(
+              dimension: 172,
+              child: ExcludeSemantics(
+                child: CustomPaint(
+                  painter: _AllocationPainter([
+                    for (final slice in slices)
+                      (value: slice.value, color: slice.color),
+                  ]),
+                  child: Icon(
+                    Icons.account_balance_wallet_outlined,
+                    size: 32,
+                    color: Theme.of(context).colorScheme.primary,
+                  ),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 20),
+          for (final slice in slices)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 5),
+              child: Row(
+                children: [
+                  Container(
+                    width: 10,
+                    height: 10,
+                    decoration: BoxDecoration(
+                      color: slice.color,
+                      shape: BoxShape.circle,
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text(slice.label)),
+                  const SizedBox(width: 8),
+                  Flexible(
+                    child: Text(
+                      '${zar(slice.value)} · ${(slice.value / total * 100).round()}%',
+                      textAlign: TextAlign.end,
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          const SizedBox(height: 8),
+          Text(
+            'Includes savings and debt repayments.',
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+class _AllocationPainter extends CustomPainter {
+  _AllocationPainter(this.slices);
+  final List<({int value, Color color})> slices;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final total = slices.fold(0, (sum, slice) => sum + slice.value);
+    if (total == 0) return;
+    final rect = (Offset.zero & size).deflate(13);
+    var angle = -pi / 2;
+    for (final slice in slices) {
+      final sweep = slice.value / total * 2 * pi;
+      final gap = slices.length == 1 ? 0.0 : min(.035, sweep / 3);
+      canvas.drawArc(
+        rect,
+        angle + gap / 2,
+        sweep - gap,
+        false,
+        Paint()
+          ..color = slice.color
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 22,
+      );
+      angle += sweep;
+    }
+  }
+
+  @override
+  bool shouldRepaint(_AllocationPainter oldDelegate) =>
+      oldDelegate.slices != slices;
+}
+
+List<int> dailyOutgoings(Json month, String selectedMonth) {
+  final date = DateTime.parse('$selectedMonth-01');
+  final values = List.filled(DateTime(date.year, date.month + 1, 0).day, 0);
+  final outgoingItems = {
+    for (final group in groupsOf(month))
+      if (classificationOf(group) != 'income')
+        for (final item in itemsOf(group)) item['id'],
+  };
+  for (final tx in transactionsOf(month)) {
+    if (outgoingItems.contains(tx['item'])) {
+      final day = DateTime.parse(tx['date'] as String).day;
+      values[day - 1] += cents(tx['amount'] as num);
+    }
+  }
+  for (var index = 1; index < values.length; index++) {
+    values[index] += values[index - 1];
+  }
+  return values;
+}
+
+class SpendingTimeline extends StatelessWidget {
+  const SpendingTimeline({
+    super.key,
+    required this.month,
+    required this.monthKey,
+    required this.totals,
+  });
+  final Json month;
+  final String monthKey;
+  final MonthTotals totals;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final values = dailyOutgoings(month, monthKey);
+    final maximum = max(1, max(values.last, totals.plannedOutgoings));
+    final today = ledgerToday();
+    final currentMonth = dateKey(today).substring(0, 7);
+    var latestDay = 1;
+    for (var day = 0; day < values.length; day++) {
+      if (values[day] > (day == 0 ? 0 : values[day - 1])) latestDay = day + 1;
+    }
+    final visibleDays = monthKey == currentMonth
+        ? max(today.day, latestDay)
+        : monthKey.compareTo(currentMonth) > 0
+        ? latestDay
+        : values.length;
+    return LedgerCard(
+      title: 'Outgoings through the month',
+      children: [
+        if (totals.actualOutgoings == 0)
+          const Text('Record an outgoing to start your spending curve.')
+        else ...[
+          AmountRow('Recorded', totals.actualOutgoings),
+          AmountRow('Monthly plan', totals.plannedOutgoings),
+          const SizedBox(height: 12),
+          Text(zar(maximum), style: theme.textTheme.bodySmall),
+          const SizedBox(height: 6),
+          Semantics(
+            label:
+                'Cumulative recorded outgoings ${zar(totals.actualOutgoings)} against a monthly plan of ${zar(totals.plannedOutgoings)}',
+            value: values
+                .take(visibleDays)
+                .indexed
+                .map((entry) => 'Day ${entry.$1 + 1}: ${zar(entry.$2)}')
+                .join('; '),
+            child: SizedBox(
+              height: 148,
+              width: double.infinity,
+              child: CustomPaint(
+                painter: _SpendingPainter(
+                  values,
+                  totals.plannedOutgoings,
+                  visibleDays,
+                  theme.colorScheme.primary,
+                  theme.colorScheme.outlineVariant,
+                  theme.colorScheme.outline,
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              const Expanded(child: Text('Day 1')),
+              Expanded(
+                child: Text('Day ${values.length}', textAlign: TextAlign.end),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          _ChartLegend(
+            color: theme.colorScheme.primary,
+            label: 'Recorded outgoings',
+          ),
+          _ChartLegend(
+            color: theme.colorScheme.outline,
+            label: 'Dashed line: monthly plan',
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+class _SpendingPainter extends CustomPainter {
+  _SpendingPainter(
+    this.values,
+    this.budget,
+    this.visibleDays,
+    this.color,
+    this.gridColor,
+    this.budgetColor,
+  );
+  final List<int> values;
+  final int budget, visibleDays;
+  final Color color, gridColor, budgetColor;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final maximum = max(1, max(values.last, budget));
+    double y(int value) =>
+        size.height - 3 - value / maximum * (size.height - 6);
+    final grid = Paint()
+      ..color = gridColor
+      ..strokeWidth = 1;
+    for (var row = 0; row <= 3; row++) {
+      final height = 3 + row / 3 * (size.height - 6);
+      canvas.drawLine(Offset(0, height), Offset(size.width, height), grid);
+    }
+    final budgetLine = Paint()
+      ..color = budgetColor
+      ..strokeWidth = 2;
+    for (var x = 0.0; x < size.width; x += 10) {
+      canvas.drawLine(
+        Offset(x, y(budget)),
+        Offset(min(x + 5, size.width), y(budget)),
+        budgetLine,
+      );
+    }
+    final path = Path()..moveTo(0, y(values.first));
+    final end = min(visibleDays, values.length) - 1;
+    for (var index = 1; index <= end; index++) {
+      path.lineTo(index / (values.length - 1) * size.width, y(values[index]));
+    }
+    final endX = end / (values.length - 1) * size.width;
+    final fill = Path.from(path)
+      ..lineTo(endX, size.height)
+      ..lineTo(0, size.height)
+      ..close();
+    canvas.drawPath(fill, Paint()..color = color.withValues(alpha: .1));
+    canvas.drawPath(
+      path,
+      Paint()
+        ..color = color
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 3
+        ..strokeJoin = StrokeJoin.round,
+    );
+    canvas.drawCircle(Offset(endX, y(values[end])), 4, Paint()..color = color);
+  }
+
+  @override
+  bool shouldRepaint(_SpendingPainter oldDelegate) =>
+      oldDelegate.values != values ||
+      oldDelegate.budget != budget ||
+      oldDelegate.visibleDays != visibleDays ||
+      oldDelegate.color != color ||
+      oldDelegate.gridColor != gridColor ||
+      oldDelegate.budgetColor != budgetColor;
+}
+
+class _ChartLegend extends StatelessWidget {
+  const _ChartLegend({required this.color, required this.label});
+  final Color color;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 3),
+    child: Row(
+      children: [
+        Container(width: 14, height: 4, color: color),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(label, style: Theme.of(context).textTheme.bodySmall),
+        ),
+      ],
+    ),
+  );
+}
+
+class AnnualCashFlow extends StatelessWidget {
+  const AnnualCashFlow({
+    super.key,
+    required this.workspace,
+    required this.year,
+    required this.onMonth,
+  });
+  final Workspace workspace;
+  final int year;
+  final ValueChanged<String> onMonth;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final months = [
+      for (var i = 1; i <= 12; i++)
+        (
+          key: monthKey(DateTime(year, i)),
+          label: DateFormat('MMM').format(DateTime(year, i)),
+          totals: workspace.months.containsKey(monthKey(DateTime(year, i)))
+              ? MonthTotals(workspace.months[monthKey(DateTime(year, i))]!)
+              : null,
+        ),
+    ];
+    final maximum = months.fold(
+      1,
+      (value, month) => max(
+        value,
+        max(
+          month.totals?.actualIncome ?? 0,
+          month.totals?.actualOutgoings ?? 0,
+        ),
+      ),
+    );
+    return LedgerCard(
+      title: 'Income & outgoings',
+      children: [
+        Text('$year · recorded transactions', style: theme.textTheme.bodySmall),
+        if (maximum == 1 &&
+            months.every(
+              (month) =>
+                  month.totals == null ||
+                  (month.totals!.actualIncome == 0 &&
+                      month.totals!.actualOutgoings == 0),
+            ))
+          const Padding(
+            padding: EdgeInsets.only(top: 12),
+            child: Text('Record transactions to compare your months.'),
+          )
+        else ...[
+          const SizedBox(height: 12),
+          Text(zar(maximum), style: theme.textTheme.bodySmall),
+          const SizedBox(height: 8),
+          LayoutBuilder(
+            builder: (context, constraints) => SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: SizedBox(
+                width: max(720, constraints.maxWidth),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    for (final month in months)
+                      Expanded(
+                        child: Semantics(
+                          label:
+                              '${monthName(month.key)}: income ${zar(month.totals?.actualIncome ?? 0)}, outgoings ${zar(month.totals?.actualOutgoings ?? 0)}',
+                          child: Tooltip(
+                            message:
+                                '${monthName(month.key)}\nIncome ${zar(month.totals?.actualIncome ?? 0)}\nOutgoings ${zar(month.totals?.actualOutgoings ?? 0)}',
+                            child: InkWell(
+                              onTap: month.totals == null
+                                  ? null
+                                  : () => onMonth(month.key),
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 6,
+                                  vertical: 8,
+                                ),
+                                child: Column(
+                                  children: [
+                                    SizedBox(
+                                      height: 140,
+                                      child: Row(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.center,
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.end,
+                                        children: [
+                                          Container(
+                                            width: 12,
+                                            height:
+                                                140 *
+                                                (month.totals?.actualIncome ??
+                                                    0) /
+                                                maximum,
+                                            decoration: BoxDecoration(
+                                              color: theme.colorScheme.primary,
+                                              borderRadius:
+                                                  const BorderRadius.vertical(
+                                                    top: Radius.circular(4),
+                                                  ),
+                                            ),
+                                          ),
+                                          const SizedBox(width: 4),
+                                          Container(
+                                            width: 12,
+                                            height:
+                                                140 *
+                                                (month
+                                                        .totals
+                                                        ?.actualOutgoings ??
+                                                    0) /
+                                                maximum,
+                                            decoration: const BoxDecoration(
+                                              color: Color(0xffbf985e),
+                                              borderRadius:
+                                                  BorderRadius.vertical(
+                                                    top: Radius.circular(4),
+                                                  ),
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                    const SizedBox(height: 8),
+                                    Text(
+                                      month.label,
+                                      style: theme.textTheme.bodySmall,
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          _ChartLegend(color: theme.colorScheme.primary, label: 'Income'),
+          const _ChartLegend(
+            color: Color(0xffbf985e),
+            label: 'Outgoings, including savings',
+          ),
+          const Text('Swipe to explore · Tap a month to open it'),
+        ],
+      ],
+    );
+  }
+}
+
 List<Widget> overviewCards(
   BuildContext context,
   MonthTotals totals,
   ValueChanged<Json> openGroup,
   VoidCallback openBudget,
+  Json month,
+  String selectedMonth,
 ) {
   final theme = Theme.of(context);
   final expenses = totals.expenses.toList();
@@ -159,30 +631,30 @@ List<Widget> overviewCards(
     Container(
       padding: const EdgeInsets.fromLTRB(19, 19, 19, 16),
       decoration: BoxDecoration(
-        color: const Color(0xff152b40),
+        color: theme.colorScheme.surfaceContainer,
         borderRadius: BorderRadius.circular(19),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Text(
+          Text(
             'Actual balance',
-            style: TextStyle(color: Color(0xffb8cddd)),
+            style: TextStyle(color: theme.colorScheme.onSurfaceVariant),
           ),
           const SizedBox(height: 5),
           Text(
             zar(totals.actualBalance),
             style: theme.textTheme.headlineLarge?.copyWith(
               color: totals.actualBalance < 0
-                  ? const Color(0xffffaab0)
-                  : const Color(0xfff2fffb),
+                  ? theme.colorScheme.error
+                  : theme.colorScheme.primary,
               fontWeight: FontWeight.w700,
             ),
           ),
           const SizedBox(height: 12),
-          const Divider(color: Color(0xff476175)),
+          Divider(color: theme.colorScheme.outlineVariant),
           DefaultTextStyle.merge(
-            style: const TextStyle(color: Color(0xffe8f3fb)),
+            style: TextStyle(color: theme.colorScheme.onSurface),
             child: Column(
               children: [
                 AmountRow('Recorded income', totals.actualIncome),
@@ -193,6 +665,8 @@ List<Widget> overviewCards(
         ],
       ),
     ),
+    OutgoingsBreakdown(totals: totals),
+    SpendingTimeline(month: month, monthKey: selectedMonth, totals: totals),
     LedgerCard(
       title: 'Budget position',
       children: [
@@ -286,23 +760,6 @@ List<Widget> overviewCards(
                 ),
               ),
             ),
-      ],
-    ),
-    LedgerCard(
-      title: 'Spending by classification',
-      children: [
-        if (expenses.isEmpty)
-          const Text('Your spending categories will appear here.'),
-        for (final entry in classifications.entries)
-          if (entry.key != 'income' &&
-              (totals.planFor(entry.key) > 0 ||
-                  totals.actualFor(entry.key) > 0)) ...[
-            AmountRow(entry.value, totals.actualFor(entry.key)),
-            Text(
-              '${zar(totals.planFor(entry.key))} planned',
-              style: theme.textTheme.bodySmall,
-            ),
-          ],
       ],
     ),
     LedgerCard(
@@ -503,6 +960,7 @@ List<Widget> annualCards(
         AmountRow('Actual balance', income - expense),
       ],
     ),
+    AnnualCashFlow(workspace: workspace, year: year, onMonth: onMonth),
     LedgerCard(
       title: 'Outgoings by classification',
       children: [

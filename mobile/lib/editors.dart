@@ -81,6 +81,7 @@ Future<bool> editCategory(
     context,
     (context) => StatefulBuilder(
       builder: (context, setState) => AlertDialog(
+        actionsOverflowButtonSpacing: 8,
         title: Text(
           group == null
               ? 'New category'
@@ -91,6 +92,7 @@ Future<bool> editCategory(
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
+            spacing: 12,
             children: [
               TextField(
                 controller: name,
@@ -98,7 +100,6 @@ Future<bool> editCategory(
                 autofocus: true,
                 decoration: const InputDecoration(labelText: 'Category name'),
               ),
-              const SizedBox(height: 12),
               if (group?['name'] != 'Income')
                 DropdownButtonFormField<String>(
                   isExpanded: true,
@@ -218,17 +219,18 @@ Future<bool> editItem(BuildContext context, Json group, [Json? item]) async {
     context,
     (context) => StatefulBuilder(
       builder: (context, setState) => AlertDialog(
+        actionsOverflowButtonSpacing: 8,
         scrollable: true,
         title: Text(item == null ? 'New budget item' : 'Edit budget item'),
         content: Column(
           mainAxisSize: MainAxisSize.min,
+          spacing: 12,
           children: [
             TextField(
               controller: name,
               autofocus: true,
               decoration: const InputDecoration(labelText: 'Item name'),
             ),
-            const SizedBox(height: 12),
             TextField(
               controller: amount,
               decoration: const InputDecoration(
@@ -328,12 +330,14 @@ Future<bool> editTransaction(
     context,
     (context) => StatefulBuilder(
       builder: (context, setState) => AlertDialog(
+        actionsOverflowButtonSpacing: 8,
         title: Text(
           transaction == null ? 'New transaction' : 'Edit transaction',
         ),
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
+            spacing: 12,
             children: [
               DropdownButtonFormField<String>(
                 isExpanded: true,
@@ -466,10 +470,12 @@ Future<bool> editGoal(
     context,
     (context) => StatefulBuilder(
       builder: (context, setState) => AlertDialog(
+        actionsOverflowButtonSpacing: 8,
         title: Text(goal == null ? 'New savings goal' : 'Edit savings goal'),
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
+            spacing: 12,
             children: [
               TextField(
                 controller: name,
