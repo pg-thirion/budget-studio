@@ -22,7 +22,19 @@ flutter build apk --release
 adb install -r build/app/outputs/flutter-apk/app-release.apk
 ```
 
-The release-mode APK uses the local debug signing key for sideloading and device testing. Configure a signing key for store distribution.
+Release builds use the upload key configured in `android/key.properties`. This file and all keystores are ignored by Git. Keep the keystore outside the repository and back it up with its alias and passwords. The settings are `storeFile`, `storePassword`, `keyAlias` and `keyPassword`; `storeFile` should be an absolute path with forward slashes. Release signing never falls back to the debug key.
+
+Build the Google Play upload bundle with:
+
+```sh
+flutter build appbundle --release
+```
+
+The output is `build/app/outputs/bundle/release/app-release.aab`. Use Play App Signing for distribution. The APK is at `build/app/outputs/flutter-apk/app-release.apk`.
+
+An APK signed with the upload key cannot update an existing debug-signed installation. Export a JSON backup before uninstalling the old app. Do not commit the upload key or its recovery credentials.
+
+If OneDrive locks generated resource folders during a build, use a checkout or temporary project copy outside OneDrive. Keep signing settings private in that copy too.
 
 ## iOS
 

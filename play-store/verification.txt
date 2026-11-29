@@ -20,7 +20,15 @@ Anonymous HTTP GET returned 200 and the Ledger/BuildMyApp policy content.
 GitHub Pages source: android branch, /docs folder.
 Repository was already public; visibility was not changed.
 
+Signed Android release builds subsequently verified:
+APK and AAB version 0.1.4, build 5; application ID com.pgthirion.budget_studio.
+Both signatures match the new BuildMyApp upload certificate.
+APK non-debuggable; minimum API 24, target API 36; 16KB ZIP alignment passed.
+Both archives passed integrity checks and exclude private signing files.
+Outputs are provided separately in mobile/build/releases, outside this listing ZIP.
+The upload key and recovery credentials are outside the repository; signing settings are ignored.
+
 Not verified:
-Signed release bundle, physical-device rendering, production authentication,
+Physical-device rendering, production authentication,
 cloud isolation/sync, deletion fulfilment, provider retention settings or Play Console acceptance.
 No Play Console upload was performed. No full Git-history audit was performed.

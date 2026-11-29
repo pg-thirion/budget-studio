@@ -11,5 +11,5 @@
   "websiteUrl": "https://pg-thirion.github.io/budget-studio/",
   "adsInCurrentSource": false,
   "inAppPurchasesInCurrentSource": false,
-  "note": "The public privacy policy returned HTTP 200 on 2026-11-29. The release binary, deletion process and Console declarations still require verification."
+  "note": "The public privacy policy returned HTTP 200 on 2026-11-29. APK/AAB 0.1.4+5 signatures, package identity and archive integrity were verified locally; account deletion, device behaviour and Console declarations still require verification."
 }

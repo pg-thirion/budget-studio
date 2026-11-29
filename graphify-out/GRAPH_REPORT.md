@@ -1,13 +1,13 @@
 # Graph Report - budget-studio  (2026-11-29)
 
 ## Corpus Check
-- 41 files · ~27,729 words
+- 42 files · ~28,315 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 38 file(s) not represented in the graph (top: .xml 11, (none) 7, .plist 4)
-- WARNING: 38 of 140 files seen (27%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- WARNING: 38 of 142 files seen (27%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 484 nodes · 545 edges · 32 communities (18 shown, 14 thin omitted)
+- 485 nodes · 548 edges · 31 communities (17 shown, 14 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -35,31 +35,30 @@
 - _CloudBudgetState
 - BudgetHome
 - build_pack.py
-- Ledger Google Play publishing pack
 - _reports
 
 ## God Nodes (most connected - your core abstractions)
 1. `dependencies` - 8 edges
 2. `Ledger / Budget Studio` - 7 edges
-3. `build()` - 6 edges
-4. `Ledger Google Play publishing pack` - 6 edges
-5. `AppDelegate` - 5 edges
-6. `Ledger for Android and iOS` - 5 edges
+3. `Ledger Google Play publishing pack` - 6 edges
+4. `build()` - 6 edges
+5. `Ledger for Android and iOS` - 5 edges
+6. `AppDelegate` - 5 edges
 7. `Workspace` - 4 edges
 8. `_CloudBudgetState` - 4 edges
 9. `scripts` - 4 edges
-10. `BudgetHome` - 3 edges
+10. `record()` - 3 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `BudgetHome` --inherits--> `StatefulWidget`  [EXTRACTED]
-  mobile/lib/budget_home.dart → None  _Bridges community 26 → community 25_
-- `SignInScreen` --inherits--> `StatefulWidget`  [EXTRACTED]
+- `_BudgetHomeState` --inherits--> `State`  [EXTRACTED]
+  mobile/lib/budget_home.dart → None  _Bridges community 25 → community 26_
+- `_SignInScreenState` --inherits--> `State`  [EXTRACTED]
   mobile/lib/sign_in.dart → None  _Bridges community 25 → community 6_
 
 ## Import Cycles
 - None detected.
 
-## Communities (32 total, 14 thin omitted)
+## Communities (31 total, 14 thin omitted)
 
 ### Community 0 - "workspace.dart"
 Cohesion: 0.04
@@ -106,8 +105,8 @@ Cohesion: 0.10
 Nodes (12): main, main, main, main, sampleMonth, main, main, demoWorkspace (+4 more)
 
 ### Community 11 - "Ledger / Budget Studio"
-Cohesion: 0.14
-Nodes (12): Android APK, Backups and sync, iOS, Ledger for Android and iOS, Run and test, Configure Supabase, Deploy to Vercel, Ledger / Budget Studio (+4 more)
+Cohesion: 0.10
+Nodes (18): Android APK, Backups and sync, iOS, Ledger for Android and iOS, Run and test, APK and AAB: provided separately, Complete the remaining Console declarations, Ledger Google Play publishing pack (+10 more)
 
 ### Community 13 - "vercel.json"
 Cohesion: 0.40
@@ -129,12 +128,8 @@ Nodes (15): amoled, AppAppearance, background, black, border, buttonPadding, but
 Cohesion: 0.33
 Nodes (4): _CloudBudget, _CloudBudgetState, LedgerApp, _LedgerAppState
 
-### Community 29 - "Ledger Google Play publishing pack"
-Cohesion: 0.29
-Nodes (6): Complete the remaining Console declarations, Ledger Google Play publishing pack, Privacy page and GitHub Pages, Rebuild the assets, Release binary: not included, Upload these files
-
 ## Knowledge Gaps
-- **262 isolated node(s):** `_Page`, `workspace`, `status`, `onSignOut`, `onTheme` (+257 more)
+- **262 isolated node(s):** `actual`, `actualBalance`, `actualFor`, `actualIncome`, `actualOutgoings` (+257 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 376 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -143,7 +138,7 @@ _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Workspace` connect `main.dart` to `workspace.dart`, `budget_home.dart`, `reports.dart`?**
   _High betweenness centrality (0.053) - this node is a cross-community bridge._
-- **What connects `_Page`, `workspace`, `status` to the rest of the system?**
+- **What connects `actual`, `actualBalance`, `actualFor` to the rest of the system?**
   _262 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `workspace.dart` be split into smaller, more focused modules?**
   _Cohesion score 0.03508771929824561 - nodes in this community are weakly interconnected._

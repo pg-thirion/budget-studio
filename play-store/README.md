@@ -49,9 +49,11 @@ Before making the repository public, review **all Git history**, not only the cu
 - **Audience and content rating:** choose the real intended audience and complete Google's questionnaire yourself. Do not copy an invented age rating. Choose supported countries and review the ZAR-only limitation before broad distribution.
 - **Personal developer account testing:** if your account is subject to the newer personal-account rules, run a closed test with at least 12 opted-in testers continuously for 14 days before applying for production access. [Testing rules](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en).
 
-## Release binary: not included
+## APK and AAB: provided separately
 
-The inspected Android build currently signs release builds with the **debug key**. Configure an upload signing key and Play App Signing before building the upload bundle; keep key material out of Git. Confirm the permanent application ID, version code, current [target API requirement](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en), release manifest and actual supported devices. Then build a signed release Android App Bundle using Flutter's [official Android release guide](https://docs.flutter.dev/deployment/android).
+Android release signing now reads a private upload key through the ignored `mobile/android/key.properties` file. The key and recovery credentials are stored outside the repository. Back up both securely. APK and AAB files are separate downloads, not embedded in this listing ZIP. Build instructions and standard output locations are in [mobile/README.md](../mobile/README.md).
+
+Use Play App Signing for distribution. Confirm the permanent application ID, version code, current [target API requirement](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en), release manifest and actual supported devices. See Flutter's [official Android release guide](https://docs.flutter.dev/deployment/android). An upload-key-signed APK cannot update an existing debug installation; export a backup before uninstalling the old app.
 
 Before submitting, install the release build and verify account creation, confirmation, sign-in, isolation between two accounts, save/reload, conflicts, import/export, privacy navigation and the deletion process. Inspect phone and both tablet layouts on devices or emulators. This pack's widget tests and renders do not replace release-device or live-backend testing.
 
